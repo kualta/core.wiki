@@ -1,7 +1,8 @@
 ### Table of contents
-***
 
 * Quick Start guide
+* Building
+* Contributing 
 
 ***
 

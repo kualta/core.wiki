@@ -1,6 +1,6 @@
 # Preamble
 To use **Core Engine** first you have to decide on set of modules you wish to build your Core with.  
-This could be any of the standard modules shipped with the engine itself (see: [list of standard Core modules]()), or any of user-provided ones.
+This could be any of the standard modules shipped with the engine itself (see: [list of standard Core modules]()), or any of user-defined ones.
 
 ### In case you haven't built the library yet, see Building page of wiki first.
 ***

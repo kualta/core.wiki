@@ -30,7 +30,7 @@ cfg.Add(NewModule<InputModule>);
 cfg.Add(NewModule<EngineModule, InputModule>);
 ```
 ### 3. Build the engine by calling `core::CoreConfig::Build()`  
-Yep, as simple as that. `CoreConfig` will kindly add all of your modules together with their dependencies into your shiny `Core` object and will throw a bunch of fatals at you in case you forgot resolve any.
+Yep, as simple as that. `CoreConfig` will kindly add all of your modules into your shiny `Core` object and give it to you. Also it will throw a bunch of fatals at you in case you forgot resolve any of the dependencies.
 ```cpp
 
 core::Core core = cfg.Build();
@@ -39,6 +39,6 @@ core::Core core = cfg.Build();
 ### 4. Congratulations, you are amazing  
 At this point you have a working `Core` object and all that's left for you is to comprehend the boundaries of the universe with it!
   
-  
+***
   
 Continue reading: **Core Engine** Architecture

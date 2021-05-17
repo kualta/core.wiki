@@ -4,5 +4,5 @@ Here you can find information about the **Core Engine**.
 Refer to the table of contents on the right to find the information you need.
 
 ### New to **Core Engine**?
-* Building the library
+* [Building](https://github.com/lectroMathew/Core/wiki/Building-Core-Engine) the library
 * [Quick Start](https://github.com/lectroMathew/Core/wiki/Quick-Start-guide) guide

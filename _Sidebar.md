@@ -1,6 +1,6 @@
 ### Table of contents
 
-* Quick Start guide
+* [Quick Start guide](https://github.com/lectroMathew/Core/wiki/Quick-Start-guide)
 
 * Building
 * Contributing 

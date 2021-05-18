@@ -2,7 +2,7 @@
 
 * [Building](https://github.com/lectroMathew/Core/wiki/Building-Core-Engine)
 * [Quick Start guide](https://github.com/lectroMathew/Core/wiki/Quick-Start-guide)
-* [Contributing](https://github.com/lectroMathew/Core/blob/master/CONTRIBUTING.md) 
+* [Contributing](https://github.com/lectroMathew/Core/wiki/Contributing) 
 
 ***
 

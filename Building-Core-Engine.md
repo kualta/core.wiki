@@ -12,10 +12,16 @@ In the main repo you'll find `CMakeLists.txt`, that's where the magic happens. F
 
 To add **Core Engine** to your project you have to create your own `CMakeLists.txt` in your project's directory and add `lib/Core` as subdirectory there. This will let CMake know there's another `CMakeLists.txt` waiting for it in the `lib/Core` folder.
 
+**Windows building remark:** Windows might have hard time finding SDL2.dll, so it's important to specify `CMAKE_RUNTIME_OUTPUT_DIRECTORY` to be the same, as your executable
+
 Here's the minimal example of your `CMakeLists.txt`:  
 ```cmake
 cmake_minimum_required(VERSION 3.16)
 project(MyProject VERSION 0.0.1 DESCRIPTION "My Awesome Core Engine project")
+
+# Specify output directories
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${PROJECT_SOURCE_DIR}/out)
+set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${PROJECT_SOURCE_DIR}/out)
 
 # Create a target if you don't have one already. 
 add_executable(main src/main.cpp)

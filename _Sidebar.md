@@ -7,9 +7,9 @@
 ***
 
 ## Architecture
-* Introduction
+* [Introduction](https://github.com/lectroMathew/Core/wiki/Architecture)
 * Config system
-* Entity system
+* [Entity system](https://github.com/lectroMathew/Core/wiki/Entity-system)
 * Component system
 
 ***

@@ -1,6 +1,6 @@
 # Preamble
 To use **Core Engine** first you have to decide on set of modules you wish to build your Core with.  
-This could be any of the standard modules shipped with the engine itself (see: [list of standard Core modules]()), or any of user-defined ones.
+This could be any of the standard modules shipped with the engine itself (see: [list of standard Core modules](https://github.com/lectroMathew/Core/wiki/Architecture#list-of-standard-core-engine-modules)), or any of user-defined ones.
 
 ### In case you haven't built the library yet, see [Building](https://github.com/lectroMathew/Core/wiki/Building-Core-Engine) page of wiki first.
 ***

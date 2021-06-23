@@ -6,6 +6,11 @@ git clone https://github.com/lectroMathew/Core
 You can also download `zip` archive using your browser on the main repo page.  
 
 Move the cloned/unziped folder to your project libraries folder. For this example we'll use `lib/Core`
+
+## Prerequisites
+Before proceeding, make sure you have this installed on your system: 
+-  [Vulkan SDK](https://vulkan.lunarg.com/sdk/home) v1.2+
+
 ## Building with CMake
 CMake is a powerful tool to build differnt kinds of software, **Core Engine** is not an exception.
 In the main repo you'll find `CMakeLists.txt`, that's where the magic happens. Feel free to have a look at the build options available there.

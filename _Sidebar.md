@@ -15,9 +15,9 @@
 ***
 
 ## Core Modules
+* Application module
 * Engine module
 * Input module
-* Application module
 * Scene module
 * Network module
 * Math module

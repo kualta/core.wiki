@@ -1,6 +1,5 @@
 ## Contributing
 - **[Wiki](https://github.com/lectroMathew/Core/wiki)** is open for anyone to contribute to. You're welcome to add new pages to it, but please be responsible.
-- _Don't_ use emoji in PRs, commits, or code comments.  
 
 
 ## C++ Naming Convention 

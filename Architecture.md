@@ -13,7 +13,7 @@ Unlike Unity and Unreal engines, which only give you some degree of freedom by a
 > ### Q: Why wouldn't I want to include them? Are they bad?  
 > **A:** If you would try to serve every goal at the same time you risk to end up huge and bloated, just like the aforementioned and many other engines and tools. Thus, if any of the standard modules don't fit your project, you might want to extend or rewrite them completely, and use your own version. With **Core Engine** this process would be a breeze.
 
-By plugging different modules in and out, you might change **Core Enigne** architecture completely. This page will focus on the standard build configuration (i.e. including all the standard modules shipped with the engine itslef). 
+By plugging different modules in and out, you might change **Core Enigne** architecture completely. This page will focus on the standard build configuration (i.e. including all the standard modules shipped with the engine itself). 
 
 ## List of standard Core Engine modules
 * Engine module
